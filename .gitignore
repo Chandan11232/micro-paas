@@ -1,0 +1,16 @@
+# Sensitive data
+.env
+
+# Dependencies
+./dashboard/node_modules/
+./orchestrator-backend/node_modules/
+
+# Databases
+database.sqlite
+
+# Build and temp files
+temp_builds/
+volumes/
+
+# OS-specific files
+.DS_Store
